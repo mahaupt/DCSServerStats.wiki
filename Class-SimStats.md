@@ -1,31 +1,31 @@
-//member parameter
-protected $mysli
-
-//member functions
-public function SimStats(mysqli $mysqli)
-public function echoSiteContent()
-public static function timeToString($time)
-public function echoUpdateInfo()
-public function getPilotsTable()
-public function getWeaponsTable()
-public function getPilotsFlightsTable($pilotid = -1)
-public function getPilotsAircraftTable($pilotid = -1)
-public function getActiveFlight($pilotid)
-public function getFlightPath($pilotid, $aircraftid, $search_time, $raw_id)
-public function getCurrentFlightPositions()
-public function quicksort($seq, $key)
-public function getFlightData($flightid)
-public function echoPilotsTable()
-public function getPilotsStatistic($pilotid)
-public function echoPilotsFlightsTable($pilotid)
-public function echoFlightsTable()
-public function echoPilotsAircraftsTable($pilotid)
-public function echoAircraftsTable()
-public function echoActiveFlight($pilotid)
-public function echoPilotStatistic($pilotid)
-public function echoWeaponsTable()
-public function echoLiveRadarMapScript()
-public function echoMapScriptForFlight($flightid)
-public function getLiveRadarMapInfoJSON()
-public function getFlightPathMapInfoJSON($flightid)
-public function echoFlightDetails($flightid)
+_//member parameter_<br>
+protected $mysli<br>
+<br>
+_//member functions_<br>
+public function SimStats(mysqli $mysqli)<br>
+public function echoSiteContent()<br>
+public static function timeToString($time)<br>
+public function echoUpdateInfo()<br>
+public function getPilotsTable()<br>
+public function getWeaponsTable()<br>
+public function getPilotsFlightsTable($pilotid = -1)<br>
+public function getPilotsAircraftTable($pilotid = -1)<br>
+public function getActiveFlight($pilotid)<br>
+public function getFlightPath($pilotid, $aircraftid, $search_time, $raw_id)<br>
+public function getCurrentFlightPositions()<br>
+public function quicksort($seq, $key)<br>
+public function getFlightData($flightid)<br>
+public function echoPilotsTable()<br>
+public function getPilotsStatistic($pilotid)<br>
+public function echoPilotsFlightsTable($pilotid)<br>
+public function echoFlightsTable()<br>
+public function echoPilotsAircraftsTable($pilotid)<br>
+public function echoAircraftsTable()<br>
+public function echoActiveFlight($pilotid)<br>
+public function echoPilotStatistic($pilotid)<br>
+public function echoWeaponsTable()<br>
+public function echoLiveRadarMapScript()<br>
+public function echoMapScriptForFlight($flightid)<br>
+public function getLiveRadarMapInfoJSON()<br>
+public function getFlightPathMapInfoJSON($flightid)<br>
+public function echoFlightDetails($flightid)<br>
