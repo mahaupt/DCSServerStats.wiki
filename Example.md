@@ -1,4 +1,4 @@
-`<?php
+	<?php
 	require "config.inc.php";
 	require "functions.inc.php";
 	
@@ -10,4 +10,4 @@
 
 	echo "<h2>Pilots</h2><br><br>";
 	$this->echoPilotsTable();
-?>`
+	?>
